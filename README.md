@@ -1,48 +1,50 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+EX No. 4.1. CUT SECTION OF SOLIDS
 
-## AIM
-To create the solid model from given drawing and section the solid model
+AIM:
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+To create the 3D solid model from the given flanged boss drawing and generate its cut-section view using Autodesk Fusion 360.
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+REQUIREMENTS:
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+ * Software: Autodesk Fusion 360
+ * System Specification: Windows 10 (or compatible OS), minimum 3.16 GB RAM (integrated graphics recommended 1 GB or more)
+ * Network: 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+PROCEDURE:
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+ * Open a new design file in Autodesk Fusion 360, set the active document units to millimeters (mm), and invoke the Sketch tool.
+<img width="477" height="691" alt="Screenshot 2026-11-18 091325" src="https://github.com/user-attachments/assets/bd73d955-1e5b-4aae-a6c0-37351e77c277" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+ * Specify the Top (XY) Plane as the sketching plane for the base flange profile.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+ * Employ sketching commands (Circle, Line, Centerline) to construct the base profile: draw a central circle of diameter 50mm, establish a horizontal centerline with two symmetrical centers spaced 35mm from the origin (70 mm center-to-center distance within an overall length of 100mm draw two outer circles of diameter 30{ mm} (radius R15{ mm}), connect them with tangent lines, and add two \varnothing 12{ mm} mounting holes.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+<img width="468" height="237" alt="Screenshot 2026-11-18 091429" src="https://github.com/user-attachments/assets/097b2a24-b549-4dfa-92ba-0274e6201e2c" />
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+   * Apply sketch modification and constraint tools (Tangent, Trim, Dimension) to refine the flange boundary, enforce tangency between arcs and straight edges, and assign exact dimensional values.
+<img width="468" height="237" alt="Screenshot 2026-11-18 091429" src="https://github.com/user-attachments/assets/8db5a8bb-7bde-4018-bfdb-d87058a84dca" />
 
-8.Use revolve option to convert 2D to 3D.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+   * Utilize the Inspect tool to verify linear distances, hole spacing, and radial/diametral measurements against the drawing specifications.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+ * Complete the 2D profile using Finish Sketch to exit the sketching environment.
+<img width="467" height="151" alt="Screenshot 2026-11-26 194847" src="https://github.com/user-attachments/assets/2ae6413d-f37a-46d0-b425-f5d915a8afaa" />
 
-## OUTPUT:
 
-## RESULT:
+   * Execute Extrude on the base flange profile to form a solid base, sketch the \varnothing 50\text{ mm} central boss on the upper flange face and extrude upward to achieve a total height of 38\text{ mm}, sketch \varnothing 20\text{ mm} and \varnothing 30\text{ mm} concentric circles on the top face to cut the through-bore and counterbore, and create the radial side hole at a height of 29\text{ mm} from the bottom face intersecting the central bore.
+<img width="487" height="630" alt="Screenshot 2026-11-18 091554" src="https://github.com/user-attachments/assets/e7f862ea-6086-4972-a6bc-115bf349cd7d" />
 
-Thus, the cut section for solid model is created.
+
+ * Utilize Revolve (or Extrude / Section View in the Drawing workspace) where axisymmetric or cut-section geometry is required; transition to the Drawing workspace (ISO standard), project the Top View as the base view, and generate Section View A–A horizontally across the center to display the internal cut section.
+
+OUTPUT:
+<img width="720" height="622" alt="image" src="https://github.com/user-attachments/assets/fe7cb7d2-9526-41ad-b827-ad9fc0a718ae" />
+
+
+RESULT:
+<img width="1015" height="718" alt="Screenshot 2026-11-20 221228" src="https://github.com/user-attachments/assets/e8870354-89e3-4cb8-9f3b-0676677867d9" />
+
+Thus, the cut section for the solid model of the given flanged boss component is created and dimensioned using Autodesk Fusion 360.
 
